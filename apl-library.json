@@ -1,0 +1,20 @@
+{
+  "name": "requests_cache",
+  "package": "requests-cache",
+  "version": "1.0.0",
+  "title": "مكتبة requests_cache — تخزين مؤقت لطلبات HTTP للغة APL",
+  "description": "تخزين مؤقت لطلبات HTTP. كلمات عربية للغة APL تلف حزمة requests_cache.",
+  "entry": "requests_cache_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "requests-cache"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "requests_cache"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-requests_cache"
+}
