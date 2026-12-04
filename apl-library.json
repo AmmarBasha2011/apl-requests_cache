@@ -1,7 +1,7 @@
 {
   "name": "requests_cache",
   "package": "requests-cache",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة requests_cache — تخزين مؤقت لطلبات HTTP للغة APL",
   "description": "تخزين مؤقت لطلبات HTTP. كلمات عربية للغة APL تلف حزمة requests_cache.",
   "entry": "requests_cache_funcs.py",
